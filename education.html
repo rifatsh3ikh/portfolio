@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio</title>
+</head>
+<body>
+        <video src="vd.mp4" muted loop autoplay></video>
+        <div class="overlay"></div>
+
+    <header>
+        <a href="index.html" class="name-tag">Rifat Sheikh</a>
+
+        <nav> 
+            <ul class="sidebar">
+            <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#FFFFFF"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="recentwork.html" >Recent Work</a></li>           
+            <li><a href="projects.html" >Projects</a></li>
+            <li><a href="skills.html" >Skills</a></li>
+            <li><a href="education.html" class="active">Education</a></li>
+            <li><a href="contact.html" >Contact</a></li></ul>
+
+            <ul>
+            <li class="hide"><a href="index.html" >Home</a></li>
+            <li class="hide"><a href="recentwork.html" >Recent Work</a></li>           
+            <li class="hide"><a href="projects.html" >Projects</a></li>
+            <li class="hide"><a href="skills.html" >Skills</a></li>
+            <li class="hide"><a href="education.html" class="active">Education</a></li>
+            <li class="hide"><a href="contact.html" >Contact</a></li>
+            <li class="menu" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#FFFFFF"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+        </nav> 
+
+        <script>
+            function showSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+            function hideSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+        </script>
+
+    </header>
+
+    <div class="grid-container2 one-column">
+        <div class="card">
+            <h2>Bachelor of Science in Computer Science & Engineering</h2> <br>
+            <h3>Stamford University Bangladesh, Siddeswari, Dhaka</h3> <br>
+            <p>Jan 2026–Present</p>
+            
+        </div>
+
+    <div class="card">
+        <h2>Higher Secondary Certificate</h2> <br>
+        <h3>Khilgaon Govt. Colony School and College, Khilgaon, Dhaka</h3> <br>
+        <p>GPA: 4.17/5.00, Year 2023 – 2024</p>
+        
+    </div>
+    <div class="card">
+        <h2>Secondary School Certificate</h2> <br>
+        <h3>Mohanagar Ideal School and College, Mugda, Dhaka</h3> <br>
+        <p>GPA: 4.67/5.00, Year 2021 – 2022</p>
+        
+    </div>
+    </div>
+</body>
+</html>
